@@ -493,10 +493,11 @@ section[id] {
 
 .cover-stack img {
   width: 100%;
-  border-radius: 16px;
-  box-shadow: var(--sticker-shadow);
-  border: 3px solid #ffffff;
-  outline: 2px solid rgba(29, 78, 216, 0.18);
+  border-radius: 12px;
+  box-shadow: 0 12px 22px rgba(28, 22, 10, 0.22);
+  border: 2px solid #c4a15a;
+  outline: 1px solid rgba(92, 72, 32, 0.28);
+  background: #111111;
 }
 
 .cover-stack figure:nth-child(even) {
@@ -641,12 +642,14 @@ section[id] {
 
 .volume-card img {
   width: 100%;
-  aspect-ratio: 496 / 702;
+  aspect-ratio: 1500 / 1994;
   object-fit: cover;
-  object-position: top;
-  background: var(--sky);
-  border-radius: 16px;
-  border: 3px solid #ffffff;
+  object-position: center;
+  background: #111111;
+  border-radius: 12px;
+  border: 2px solid #c4a15a;
+  outline: 1px solid rgba(92, 72, 32, 0.28);
+  box-shadow: 0 10px 18px rgba(28, 22, 10, 0.18);
 }
 
 .volume-body {
