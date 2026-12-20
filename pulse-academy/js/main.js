@@ -16,10 +16,10 @@
     node.textContent = formatIqd(pricing.fullCoursePrice);
   });
   document.querySelectorAll("[data-currency]").forEach(function (node) {
-    node.textContent = pricing.currencyNameAr || "دينار عراقي";
+    node.textContent = pricing.currencyName || "Iraqi dinars";
   });
   document.querySelectorAll("[data-price-status]").forEach(function (node) {
-    if (pricing.priceStatusAr) node.textContent = pricing.priceStatusAr;
+    if (pricing.priceStatus) node.textContent = pricing.priceStatus;
   });
 
   const email = String(contact.email || "").trim();
@@ -33,17 +33,16 @@
     if (email) {
       contactRoot.classList.remove("is-placeholder");
       contactRoot.classList.add("is-ready");
-      if (title) title.textContent = "البريد الإلكتروني للتواصل";
-      if (body) body.textContent = "راسل Pulse Academy على هذا العنوان لشراء حق الوصول.";
+      if (title) title.textContent = "Contact email";
+      if (body) body.textContent = "Email Pulse Academy at this address to buy access.";
       if (value) {
         value.textContent = email;
-        value.setAttribute("dir", "ltr");
         if (value.tagName === "A") value.setAttribute("href", "mailto:" + email);
       }
       if (action) {
         action.hidden = false;
         action.setAttribute("href", "mailto:" + email);
-        action.textContent = "مراسلة Pulse Academy";
+        action.textContent = "Email Pulse Academy";
       }
     }
   }
@@ -54,11 +53,13 @@
     navToggle.addEventListener("click", function () {
       const open = nav.classList.toggle("is-open");
       navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
     nav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
         nav.classList.remove("is-open");
         navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "Open menu");
       });
     });
   }

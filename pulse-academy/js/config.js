@@ -1,15 +1,16 @@
 /**
- * إعدادات الموقع — عدّل هذا الملف فقط لتغيير الأسعار أو بريد التواصل.
+ * Site settings — edit this file only to change prices or the contact email.
  *
- * الأسعار أدناه اقتراح غير معتمد بعد من صاحب Pulse Academy.
+ * The prices below are a suggestion and have not yet been confirmed by Pulse Academy.
  */
 window.PULSE_ACADEMY = {
   pricing: {
     currencyCode: "IQD",
-    currencyNameAr: "دينار عراقي",
+    currencyName: "Iraqi dinars",
     sectionPrice: 15000,
     fullCoursePrice: 45000,
-    priceStatusAr: "الأسعار المعروضة اقتراح قابل للتعديل، ويُؤكَّد المبلغ النهائي عند التواصل مع Pulse Academy.",
+    priceStatus:
+      "The prices shown are a suggested starting point and can be adjusted. The final amount is confirmed when you contact Pulse Academy.",
   },
   contact: {
     email: "pulseacademy.iq@gmail.com",
