@@ -1,0 +1,36 @@
+{
+  "partnerName": "LOSSI AVI-AGRO SERVICE",
+  "creatorName": "Aristide KIENOU",
+  "lastUpdated": "2026-12-31",
+  "lastUpdatedLabel": "31 décembre 2026",
+  "currency": "USD",
+  "platformFeeRate": 0.08,
+  "creatorShareRate": 0.4,
+  "guides": [
+    {
+      "id": "standard",
+      "title": "Réussir l'élevage du poulet local – Édition Standard",
+      "priceUsd": 9.99,
+      "url": "https://aristide-guides.vela-content.workers.dev/standard/",
+      "salesLast7Days": 0,
+      "salesTotal": 0,
+      "revenueTotalUsd": 0
+    },
+    {
+      "id": "complete",
+      "title": "Guide pratique de l'aviculture – Édition Complète",
+      "priceUsd": 14.99,
+      "url": "https://aristide-guides.vela-content.workers.dev/complete/",
+      "salesLast7Days": 0,
+      "salesTotal": 0,
+      "revenueTotalUsd": 0
+    }
+  ],
+  "weeks": [
+    {
+      "label": "Semaine du 24 au 31 déc. 2026",
+      "sales": 0,
+      "revenueUsd": 0
+    }
+  ]
+}

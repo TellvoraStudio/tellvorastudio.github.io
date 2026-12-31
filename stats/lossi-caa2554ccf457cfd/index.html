@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="googlebot" content="noindex, nofollow">
+  <script src="../../js/security.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord des ventes – LOSSI AVI-AGRO SERVICE | Tellvora Studio</title>
+  <meta name="description" content="Tableau de bord privé des ventes des guides LOSSI AVI-AGRO SERVICE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <link rel="stylesheet" href="stats.css">
+</head>
+<body class="stats-page">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <p class="wordmark">Tellvora Studio<span>Tableau de bord partenaire</span></p>
+      <p class="stats-header-label">Espace privé</p>
+    </div>
+  </header>
+  <main id="main">
+    <section class="stats-hero">
+      <div class="wrap">
+        <p class="kicker">Tellvora Studio</p>
+        <h1>Tableau de bord des ventes – LOSSI AVI-AGRO SERVICE</h1>
+        <p class="lead">Suivi des ventes des guides d’Aristide KIENOU. Cette page est en lecture seule&nbsp;: consultation des chiffres uniquement.</p>
+        <p class="stats-updated">Dernière mise à jour&nbsp;: <time id="last-updated" datetime="2026-12-31">31 décembre 2026</time></p>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="wrap">
+        <div id="stats-error" class="stats-error" hidden></div>
+        <div class="stats-cards" id="summary-cards">
+          <article class="stats-card">
+            <p class="kicker">Total des ventes</p>
+            <p class="stats-figure" id="card-sales">—</p>
+            <p class="stats-card-note">Nombre de ventes, toutes périodes</p>
+          </article>
+          <article class="stats-card">
+            <p class="kicker">Revenu brut</p>
+            <p class="stats-figure" id="card-revenue">—</p>
+            <p class="stats-card-note">Montant en dollars US, avant frais</p>
+          </article>
+          <article class="stats-card is-accent">
+            <p class="kicker">Part du créateur estimée</p>
+            <p class="stats-figure" id="card-share">—</p>
+            <p class="stats-card-note">40&nbsp;% après les 8&nbsp;% de frais de la plateforme</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="wrap">
+        <p class="kicker">Par guide</p>
+        <h2>Ventes par guide</h2>
+        <div class="stats-table-wrap">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th scope="col">Guide</th>
+                <th scope="col">Prix</th>
+                <th scope="col">Ventes (7 derniers jours)</th>
+                <th scope="col">Ventes (total)</th>
+                <th scope="col">Revenu total</th>
+                <th scope="col">Votre part</th>
+              </tr>
+            </thead>
+            <tbody id="guides-body">
+              <tr>
+                <td colspan="6" class="stats-loading">Chargement des chiffres…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="wrap">
+        <p class="kicker">Historique</p>
+        <h2>Historique hebdomadaire</h2>
+        <div class="stats-table-wrap">
+          <table class="stats-table stats-table-weeks">
+            <thead>
+              <tr>
+                <th scope="col">Semaine</th>
+                <th scope="col">Ventes</th>
+                <th scope="col">Revenu</th>
+                <th scope="col">Votre part</th>
+              </tr>
+            </thead>
+            <tbody id="weeks-body">
+              <tr>
+                <td colspan="4" class="stats-loading">Chargement des chiffres…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="wrap">
+        <p class="kicker">Liens à partager</p>
+        <h2>Liens des guides</h2>
+        <p class="lead">Copiez ces liens pour les placer dans vos vidéos et leurs descriptions.</p>
+        <div class="share-links" id="share-links">
+          <article class="share-card">
+            <h3>Réussir l'élevage du poulet local – Édition Standard</h3>
+            <div class="share-row">
+              <p class="share-url"><a href="https://aristide-guides.vela-content.workers.dev/standard/" target="_blank" rel="noopener noreferrer">https://aristide-guides.vela-content.workers.dev/standard/</a></p>
+            </div>
+          </article>
+          <article class="share-card">
+            <h3>Guide pratique de l'aviculture – Édition Complète</h3>
+            <div class="share-row">
+              <p class="share-url"><a href="https://aristide-guides.vela-content.workers.dev/complete/" target="_blank" rel="noopener noreferrer">https://aristide-guides.vela-content.workers.dev/complete/</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats-section">
+      <div class="wrap">
+        <aside class="stats-note">
+          <p class="kicker">À propos de ces chiffres</p>
+          <p>Les chiffres de ce tableau de bord proviennent de notre plateforme de vente (Lava) et sont mis à jour chaque lundi.</p>
+          <p>Les ventes commencent dès que les liens des guides sont partagés dans vos vidéos et leurs descriptions.</p>
+          <p>La part du créateur estimée correspond à 40&nbsp;% du montant restant après les 8&nbsp;% de frais de la plateforme&nbsp;: prix × 0,92 × 0,40 par vente.</p>
+          <p>Cette page est strictement consultative. Elle ne permet pas de se connecter à un compte, de voir un solde, de demander un paiement ni de modifier quoi que ce soit.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <p>Page privée destinée à LOSSI AVI-AGRO SERVICE. Contact&nbsp;: tellvorastudio@gmail.com</p>
+        <p>&copy; 2026 Tellvora Studio. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+  <noscript>
+    <p class="stats-noscript">Activez JavaScript pour afficher les chiffres de vente à jour.</p>
+  </noscript>
+  <script src="stats.js"></script>
+</body>
+</html>
