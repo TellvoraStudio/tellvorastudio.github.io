@@ -1,0 +1,188 @@
+/* Private partner sales dashboard — extends the studio styles */
+.stats-page .wordmark {
+  margin: 0;
+  cursor: default;
+}
+.stats-header-label {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stats-hero {
+  padding: 2.8rem 0 0.4rem;
+}
+.stats-hero h1 {
+  font-size: clamp(1.7rem, 3.6vw, 2.55rem);
+  max-width: 22ch;
+}
+.stats-updated {
+  margin: 1.1rem 0 0;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+.stats-section { padding: 2.4rem 0; }
+.stats-section + .stats-section { padding-top: 0.4rem; }
+.stats-cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 800px) {
+  .stats-cards { grid-template-columns: repeat(3, 1fr); }
+}
+.stats-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.3rem 1.25rem 1.2rem;
+}
+.stats-card .kicker { margin-bottom: 0.55rem; }
+.stats-figure {
+  margin: 0 0 0.4rem;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: var(--ink);
+}
+.stats-card-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.stats-card.is-accent {
+  background: var(--ink);
+  border-color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.stats-card.is-accent .kicker { color: #9db0ff; }
+.stats-card.is-accent .stats-figure { color: #fff; }
+.stats-card.is-accent .stats-card-note { color: rgba(255, 255, 255, 0.78); }
+.stats-table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  min-width: 42rem;
+}
+.stats-table-weeks { min-width: 28rem; }
+.stats-table th,
+.stats-table td {
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.stats-table th {
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: #fafbfe;
+  white-space: nowrap;
+}
+.stats-table tbody tr:last-child td { border-bottom: 0; }
+.stats-table td.num,
+.stats-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.stats-table .guide-title {
+  font-weight: 700;
+  color: var(--ink);
+  min-width: 14rem;
+}
+.stats-loading,
+.stats-empty {
+  color: var(--muted);
+  text-align: center;
+}
+.share-links {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+.share-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.15rem 1.2rem 1.2rem;
+}
+.share-card h3 {
+  margin: 0 0 0.7rem;
+  font-size: 1.05rem;
+}
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: stretch;
+}
+.share-url {
+  flex: 1 1 16rem;
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+.share-url a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.share-url a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.share-row .btn {
+  flex: 0 0 auto;
+  min-width: 9.5rem;
+}
+.share-status {
+  margin: 0.55rem 0 0;
+  min-height: 1.2em;
+  font-size: 0.88rem;
+  color: #157347;
+  font-weight: 700;
+}
+.stats-note {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 1.3rem 1.3rem 0.4rem;
+  max-width: 46rem;
+}
+.stats-note p { color: var(--ink-soft); }
+.stats-error {
+  margin: 0 0 1.2rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  background: #fff4f2;
+  border: 1px solid #f0c7c0;
+  color: #9b2c2c;
+  font-weight: 700;
+}
+.stats-noscript {
+  width: min(var(--max), calc(100% - 2.5rem));
+  margin: 1rem auto 2rem;
+  color: var(--muted);
+}
+@media (max-width: 720px) {
+  .stats-hero { padding-top: 2rem; }
+  .stats-hero h1 { max-width: none; }
+  .share-row .btn { width: 100%; }
+}
